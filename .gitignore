@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Raw images omitted since dpdl-benchmark/malaria lists no redistribution license.
+images/

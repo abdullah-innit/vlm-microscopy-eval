@@ -1,0 +1,78 @@
+model,image,ground_truth,prompt_type,latency_sec,response,verdict,notes
+qwen3.5:4b,label0_01.jpg,Parasitized,description,28.86,"The cell exhibits a pale pink to light purple cytoplasm with a somewhat granular or uneven texture, and it has been stained using what appears to be Giemsa or Wright stain, giving it characteristic hues. Notable unusual features include a small dark purple inclusion near the top edge and fainter purplish circular inclusions scattered within the cytoplasm, possibly representing pigment granules, nucleoli, or parasitic structures depending on context. The overall morphology suggests this may be an amastigote form of Leishmania or a similar intracellular parasite embedded in host tissue.",,
+qwen3.5:4b,label0_01.jpg,Parasitized,annotation,3.3,3,,
+qwen3.5:4b,label0_01.jpg,Parasitized,diagnosis,14.64,"Based on the visual evidence in the image, here is the classification:
+
+**Classification:** Uninfected
+
+**Visual Reason:** The cell exhibits a smooth, homogeneous pink coloration with no visible signs of an internal parasite, such as the ring-shaped forms (schizonts) or ameboid trophozoites characteristic of malaria. Notably, there is a lack of ""intracellular eosinophilic inclusions"" (often referred to as *Schüffner's dots*) within the cytoplasm, which would typically appear as small purple/blue speckles inside an infected red blood cell.
+
+**Confidence:** High",,
+qwen3.5:4b,label0_02.jpg,Parasitized,description,12.34,"The cell exhibits a pale pink to light purple hue with a relatively smooth texture, characteristic of its cytoplasmic content after standard histological staining. There is a distinct dark purple or magenta inclusion visible near the lower left edge, which may represent a nucleus or an intracellular vesicle that has taken up more stain than the surrounding material.",,
+qwen3.5:4b,label0_02.jpg,Parasitized,annotation,11.85,"Based on the provided image, there is **1** distinct spot located at the bottom of the cell. It appears as a small, ring-like or oval-shaped purple-stained object situated in the lower-left corner.",,
+qwen3.5:4b,label0_02.jpg,Parasitized,diagnosis,20.99,"Based on the provided image, here is the classification:
+
+**Classification:** Uninfected
+
+**Visual Reason:** The red blood cell appears relatively uniform in shape with a standard central pallor (the lighter area in the center), and there are no obvious signs of a parasite, such as rings or trophozoites, inside the cell.
+
+**Confidence:** Medium
+*(Note: While the image lacks clear parasitic structures, the low resolution and slight blurriness make it difficult to definitively rule out very early-stage infection like an intraerythrocytic bacterium or a ring form without higher magnification.)*",,
+qwen3.5:4b,label0_03.jpg,Parasitized,description,15.43,"The blood smear shows a pale blue background with one distinct dark purple inclusion — likely a Howell-Jolly body or similar nuclear remnant — located near the lower-left periphery of what appears to be a red blood cell. The overall staining suggests routine Wright-Giemsa preparation, where cytoplasm is lightly basophilic and nuclei stain deep purple; however, no full nucleated cell is visible here, only the small chromatin fragment embedded in or adjacent to an RBC. This finding may indicate splenic dysfunction or prior splenectomy, as Howell-Jolly bodies are typically absent when the spleen is functional.",,
+qwen3.5:4b,label0_03.jpg,Parasitized,annotation,6.25,0,,
+qwen3.5:4b,label0_03.jpg,Parasitized,diagnosis,21.54,"Based on the provided image, here is the classification:
+
+**Classification:** Uninfected
+
+**Visual Reason:** The red blood cell appears as a uniform, pale purple circle with no visible signs of parasitic infection, such as rings, dots (Schüffner's or Maurer's), or enlarged areas within the cell cytoplasm.
+
+**Confidence:** High",,
+qwen3.5:4b,label0_04.jpg,Parasitized,description,13.29,"The image shows a pale pinkish-tan cell with a smooth texture, set against a clean white background. It features two distinct purple-stained inclusions—likely nuclei or nucleoli—and faint circular outlines that suggest vacuoles or cytoplasmic structures. The overall appearance is consistent with stained histological tissue under low magnification, where subtle color variations help identify cellular components.",,
+qwen3.5:4b,label0_04.jpg,Parasitized,annotation,7.62,"I can see 2 distinct purple-stained spots inside the cell. They are located on the left side of the image, one slightly above the other.
+
+Therefore, my final answer is: **left**",,
+qwen3.5:4b,label0_04.jpg,Parasitized,diagnosis,18.73,"Based on the provided image, here is the classification:
+
+**Classification:** Uninfected
+
+**Visual Reason:** The cell exhibits a uniform pink coloration with no visible dark purple inclusions (such as ring forms), pale blue areas known as Schüffner's dots, or any distinct central pigment associated with *Plasmodium* infection. There is also no evidence of the characteristic crescent shape (gametocytes) often seen in malaria.
+
+**Confidence:** High",,
+qwen3.5:4b,label1_01.jpg,Uninfected,description,10.76,"The cell appears as a uniformly pinkish-red, smooth-edged structure with no visible internal organelles or granular textures under this magnification. Its homogeneous staining suggests it may be an artifact or a non-dividing erythrocyte rather than a typical nucleated cell, though the lack of clear membrane definition makes further identification difficult without additional context or higher resolution.",,
+qwen3.5:4b,label1_01.jpg,Uninfected,annotation,8.58,I have detected 1 distinct purple-stained spot inside this cell image. It is located in the [center] region of the cell.,,
+qwen3.5:4b,label1_01.jpg,Uninfected,diagnosis,17.03,"Based on the provided image, the classification is:
+
+**Uninfected**
+
+**Visual Reason:** The cell displays a uniform pinkish-purple color with smooth, consistent staining throughout. There is no visible dark blue to purple area inside the cell (which would indicate a chromatin-dense parasite) nor is there an obvious change in the shape or color of the cytoplasm that characterizes *Plasmodium* infection. The morphology appears standard for a healthy erythrocyte.
+
+**Confidence:** High",,
+qwen3.5:4b,label1_02.jpg,Uninfected,description,24.2,"The cell exhibits a pale, bluish-purple cytoplasm with a diffuse granular texture under low-magnification view, consistent with Wright-Giemsa staining of a mononuclear cell type. Notably, the cytoplasm contains small, distinct red-orange inclusions scattered throughout, which may represent pigment deposits or abnormal intracellular organelles rather than normal cellular structure. The overall morphology lacks clear nuclear definition due to image blur, but the color contrast between the faint blue background and vibrant reddish dots is visually striking.",,
+qwen3.5:4b,label1_02.jpg,Uninfected,annotation,11.06,0,,
+qwen3.5:4b,label1_02.jpg,Uninfected,diagnosis,42.13,"Based on the provided image, here is the classification:
+
+**Classification:** **Uninfected**
+
+**Visual Reason:** The cell appears as a smooth, round to slightly oval shape with uniform density. There are no visible signs of malaria parasites (such as ring forms, gametocytes, or trophozoites), which typically appear as small dots, pigmented spots, or irregular distortions within the red blood cell cytoplasm. The central pallor is consistent and does not suggest the distortion often caused by parasitic infection.
+
+**Confidence:** **High**",,
+qwen3.5:4b,label1_03.jpg,Uninfected,description,45.87,"The cell appears to be uniformly stained with a pale pink or salmon hue, suggesting it may have been treated with eosin or hematoxylin in histology. The texture seems smooth and homogenous without visible granules or intracellular structures, and there are no apparent unusual spots, vacuoles, or inclusions present. This even staining pattern might indicate a healthy cytoplasmic state or possibly an artifact of fixation or imaging technique.",,
+qwen3.5:4b,label1_03.jpg,Uninfected,annotation,3.95,Zero,,
+qwen3.5:4b,label1_03.jpg,Uninfected,diagnosis,23.62,"Based only on the provided image:
+
+**Classification:** Uninfected
+
+**Visual Reason:** The cell appears uniformly pink with a smooth outline and lacks any visible intracellular structures such as rings, trophozoites, schizonts, gametocytes, or pigment that would indicate malaria parasitism (e.g., *Plasmodium* spp.). There is no ring form, dot, or other morphological alteration typically seen in infected RBCs.
+
+**Confidence:** High  
+*(The absence of any discernible parasitic structures across the entire cell surface strongly supports uninfected status under light microscopy conditions typical for blood smears.)*",,
+qwen3.5:4b,label1_04.jpg,Uninfected,description,15.85,"The cell exhibits a pale lavender to light pink hue with a smooth, uniformly rounded contour and no visible surface texture or irregularity. It appears lightly stained with a diffuse cytoplasm that is nearly homogeneous, lacking distinct granules, vacuoles, or internal structures. There are faint, slightly darker areas near the center and toward the edges, but these do not represent pathological inclusions; they likely reflect minor variations in stain intensity across the cell membrane. Overall, the morphology resembles a healthy, unstressed erythrocyte under low-power microscopy without signs of infection, degeneration, or abnormal pigmentation.",,
+qwen3.5:4b,label1_04.jpg,Uninfected,annotation,3.04,0,,
+qwen3.5:4b,label1_04.jpg,Uninfected,diagnosis,16.78,"Based on the provided image, here is the classification:
+
+**Classification:** Uninfected
+
+**Visual Reason:** There are no visible signs of *Plasmodium* parasites, such as ring forms, trophozoites, or schizonts within the red blood cell. The cell appears uniformly filled with hemoglobin and lacks the characteristic chromatin dots usually seen in healthy, non-infected cells under specific staining intensities, but crucially, no distinct intracellular parasite structures are visible to suggest infection.
+
+**Confidence:** Medium
+*(Note: This assessment is based strictly on the visual evidence provided in this very low-resolution, monochromatic image where subtle details might be missed by automated detection compared to a high-quality Wright-stained micrograph.)*",,
